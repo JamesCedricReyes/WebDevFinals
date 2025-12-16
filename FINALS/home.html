@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+        <title>Byte & Brew — Log In</title>
+    </head>
+    <body style="background-color: #ffe8d6;">
+
+        <div class="container-fluid">
+            <div class="row">
+                <div class="col-7 p-5">
+                    
+                    <div class="row d-flex align-items-center">
+                        <div class="col" align="center">
+                            <img align="center" src="assets/Icon.png" style="width: 250px; height: 250px;">
+                        </div>
+                    </div>
+
+                    <div class="row d-flex align-items-center">
+                        <div class="col border custom-radius p-5" style="background-color: #cb997e;">
+                            <div class="row g-3 align-items-center">
+                                <div class="col pe-4 d-flex flex-column justify-content-center">
+                                    <h1 class="text-center mb-3"> Log-In Here </h1>
+
+                                    <div class="d-grid gap-2 mb-3">
+                                        <button type="button" class="btn btn-dark d-grid gap-2 col-10 mx-auto" data-bs-toggle="modal" data-bs-target="#AdminModal">
+                                            Admin
+                                        </button>
+
+                                        <form id="adminform" name="adminform" action="admin.php" method="POST" enctype="multipart/form-data">
+                                            <div class="modal fade" id="AdminModal" tabindex="-1" aria-labelledby="AdminModalLabel" aria-hidden="true">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h5 class="modal-title" id="AdminModalLabel">Admin Login</h5>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+
+                                                        <div class="modal-body">
+                                                            <table align="center">
+                                                                <tr>
+                                                                    <td><label> Username </label></td>
+                                                                    <td><input type="text" id="username" name="username" required style="width: 245px;"></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td><label> Password </label></td>
+                                                                    <td><input type="password" id="password" name="password" style="width: 245px;"></td>
+                                                                </tr>
+                                                            </table>
+                                                        </div>
+
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                                            <button type="submit" class="btn btn-outline-dark">Confirm</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+
+                                        <button type="button" class="btn btn-dark d-grid gap-2 col-10 mx-auto" data-bs-toggle="modal" data-bs-target="#StaffModal">
+                                            Staff
+                                        </button>
+
+                                        <form id="staffform" name="staffform" action="staff.php" method="POST" enctype="multipart/form-data">
+                                            <div class="modal fade" id="StaffModal" tabindex="-1" aria-labelledby="StaffModalLabel" aria-hidden="true">
+                                                <div class="modal-dialog">
+                                                    <div class="modal-content">
+                                                        <div class="modal-header">
+                                                            <h5 class="modal-title" id="StaffModalLabel">Staff Login</h5>
+                                                            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                                                        </div>
+                                                        <div class="modal-body">
+                                                            <table align="center">
+                                                                <tr>
+                                                                    <td><label> Username </label></td>
+                                                                    <td><input type="text" id="username" name="username" required style="width: 245px;"></td>
+                                                                </tr>
+                                                                <tr>
+                                                                    <td><label> Password </label></td>
+                                                                    <td><input type="password" id="password" name="password" style="width: 245px;"></td>
+                                                                </tr>
+                                                            </table>
+                                                        </div>
+                                                        <div class="modal-footer">
+                                                            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                                                            <button type="submit" class="btn btn-outline-dark">Confirm</button>
+                                                        </div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-5 p-5 align-items-center">
+                    <h1 style="margin-top: 80px;">Welcome to:</h1>
+                    <img src="assets/Title.png" style="height: 100px;">
+                    <p style="font-size: 20px; margin-left: 110px;">Where good coffee meets great ideas.</p><br>
+                    <p>This area is reserved for employees. After logging in, you can update menu items, manage orders, and view reports. Please keep your login information secure. We wish you good work day!</p>
+                </div>
+            </div>
+        </div>
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    </body>
+</html>
+
+<style>
+  .btn-dark {
+    background-color: #5f432c;
+    color: #ffe8d6;
+    width: 50%;
+    font-family: 'Playfair Display', serif;
+    padding: 12px 30px;
+    font-size: 18px;
+    border-radius: 10px;
+  }
+  .btn-outline-dark {
+    background-color: #5f432c;
+    color: white;
+    font-family: 'Playfair Display', serif;
+  }
+  .btn-secondary{
+    font-family: 'Playfair Display', serif;
+  }
+  .custom-radius{
+    border-radius: 20px;
+  }
+  h1{
+    color: #5f432c;
+    font-family: 'Playfair Display', serif;
+  }
+  h5{
+    font-family: 'Playfair Display', serif;
+  }
+  label{
+    font-family: 'Playfair Display', serif;
+  }
+  p{
+    color: #5f432c;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+  }
+</style>
